@@ -1,8 +1,12 @@
-# Dobot Kit
+# ![Dobot Kit — библиотека Python для DOBOT Magician по USB](https://raw.githubusercontent.com/art9762/dobot-kit/main/.github/readme/cover.svg)
 
-Управление классическим четырёхосевым **DOBOT Magician** из Python по USB. Библиотека умеет читать положение руки, двигаться по координатам, рисовать фигуры, управлять присоской и схватом, читать RGB и сбрасывать аварии контроллера. Требуется Python 3.11 или новее.
+[Установка и примеры](https://art9762.github.io/dobot-kit/guide.html) · [Справочник Python API](https://art9762.github.io/dobot-kit/api.html) · [Поведение контроллера](https://art9762.github.io/dobot-kit/behavior.html) · [PyPI](https://pypi.org/project/dobot-usb/0.3.0a4/)
 
-[Установка и примеры](https://art9762.github.io/dobot-kit/guide.html) · [Справочник Python API](https://art9762.github.io/dobot-kit/api.html) · [PyPI](https://pypi.org/project/dobot-usb/0.3.0a4/)
+**Dobot Kit** связывает Python и четырёхосевой **DOBOT Magician** по USB. Начни с чтения координат без движения руки. После этого можно задать траекторию, нарисовать фигуру, включить присоску, управлять схватом или считать цвет с датчика.
+
+| Установка | Импорт | Совместимость |
+| --- | --- | --- |
+| `dobot-usb==0.3.0a4` | `from dobot_usb import Dobot` | Python 3.11+ · классический Magician |
 
 ## От установки до первого чтения
 
@@ -22,6 +26,8 @@ with Dobot("COM3") as robot:
     x, y, z, angle = robot.position()
     print(f"X={x:.1f}  Y={y:.1f}  Z={z:.1f} мм, угол={angle:.1f}°")
 ```
+
+Перед первой командой движения убедись, что на всём пути руки достаточно свободного места. Подбери координаты для своей установки.
 
 ## Координаты и движение
 
@@ -104,6 +110,8 @@ with Dobot("COM3") as robot:
 | `python examples/check_robot.py --port COM3 position` | Прочитает позу и запомнит её до выхода из программы. |
 | `python examples/check_robot.py --port COM3 color --sensor-port GP2 --sensor-version 2` | Настроит выбранный датчик и выведет десять показаний RGB. |
 | `python examples/check_robot.py --port COM3 motion --axis z --offset 2` | Покажет цель и запросит подтверждение `MOVE`. При подтверждении установит скорость и ускорение 5%, выполнит смещение и возврат. Настройки останутся на 5%. |
+
+### Что проверено на оборудовании
 
 Выпуск **0.3.0a4** обновляет документацию к API версии **0.3.0a3**. Автотесты используют имитацию USB. На физическом Magician с прошивкой 4.0.3 ранее проверялись команды версии 0.3.0a2. Для `clear()` и `suck()` отдельно проверен обмен с имитатором. [Результаты и границы проверок](https://art9762.github.io/dobot-kit/development.html#verification) · [История выпусков](https://github.com/art9762/dobot-kit/blob/v0.3.0a4/CHANGELOG.md)
 

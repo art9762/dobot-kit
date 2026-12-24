@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-labelledby="title desc">
+  <title id="title">Dobot Kit</title>
+  <desc id="desc">USB library for the DOBOT Magician. Schematic of the arm and a square tool path.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="248" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <defs>
+      <linearGradient id="night" x1="0" x2="1" y1="0" y2="0"><stop offset="0%" stop-color="#16243e"/><stop offset="50%" stop-color="#1e3662"/><stop offset="100%" stop-color="#214b94"/></linearGradient>
+      <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#f6fcff"/><stop offset="100%" stop-color="#a0c6fa"/></linearGradient>
+      <pattern id="peg" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#e7effd" opacity="0.16"/></pattern>
+    </defs>
+    <path fill="url(#night)" d="M0 0h1200v248H0z"/>
+    <path d="M565 0h635v248H565z" fill="url(#peg)"/>
+    <path d="M633 214h523M742 39v185M1089 55v165" stroke="#abc8fa" stroke-width="1" opacity=".5" stroke-dasharray="5 6"/>
+    <ellipse cx="740" cy="209" rx="94" ry="15" fill="#0d1b35" opacity=".4"/>
+    <g stroke="#e7efff" stroke-width="2" stroke-linejoin="round">
+      <path d="M661 213v-18l21-8h116l22 8v18z" fill="#8fb4ed"/>
+      <path d="M684 187v-12l18-10h71l22 10v12z" fill="#274779"/>
+      <path d="M690 181v-38l20-12h65l13 10v40z" fill="url(#metal)"/>
+      <path d="M714 149 806 35l36 12-87 117z" fill="url(#metal)"/>
+      <path d="m812 57 231 66 6-23-219-71z" fill="url(#metal)"/>
+      <path d="M759 159 854 58l178 71" fill="none" stroke-width="7"/>
+      <path d="M733 154 824 45l216 66" fill="none" stroke="#7799ca" stroke-width="7"/>
+      <path d="M1039 107h42v28h-42z" fill="#dceaff"/>
+      <path d="M1073 93h31v53h-31z" fill="#4579bc"/>
+      <path d="M1081 146h15v14h-15z" fill="#dfecff"/>
+      <path d="M1088 161v19" stroke="#7df6d1" stroke-width="5" fill="none"/>
+    </g>
+    <g transform="translate(739 153)">
+      <circle r="27" fill="#274779" stroke="#ebf3ff" stroke-width="4"/>
+      <circle r="20" stroke="#87b1fb" fill="none" stroke-width="2"/>
+      <circle r="14" fill="#cbe0ff"/>
+    </g>
+    <g transform="translate(822 44)">
+      <circle r="24" fill="#274779" stroke="#ebf3ff" stroke-width="4"/>
+      <circle r="17" stroke="#87b1fb" fill="none" stroke-width="2"/>
+      <circle r="11" fill="#cbe0ff"/>
+    </g>
+    <g transform="translate(1039 111)">
+      <circle r="19" fill="#274779" stroke="#ebf3ff" stroke-width="4"/>
+      <circle r="12" stroke="#87b1fb" fill="none" stroke-width="2"/>
+      <circle r="6" fill="#cbe0ff"/>
+    </g>
+    <path d="M1089 186 1006 170 931 192l85 20z" fill="#7df6d1" fill-opacity=".08" stroke="#7df6d1" stroke-width="3" stroke-dasharray="8 5"/>
+    <circle cx="1089" cy="186" r="4.5" fill="#7df6d1"/>
+    <path d="M894 104v36h44m-44 0-26 14m22-46 4-5 4 5m34 28 6 4-6 4m-63 4-2 6h7" fill="none" stroke="#a8c7fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="55" y="133" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-3">Dobot Kit</text>
+    <text x="60" y="186" fill="#b6d9ff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" >Python   /   USB   /   DOBOT Magician</text>
+  </g>
+</svg>
